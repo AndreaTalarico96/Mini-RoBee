@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+@theme {
+  --color-hive-50: #fffbeb;
+  --color-hive-400: #fbbf24;
+  --color-hive-500: #f59e0b;
+  --color-hive-600: #d97706;
+  --font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+}
+
+html {
+  color-scheme: dark;
+}
