@@ -117,7 +117,7 @@ function send() {
             <span class="text-zinc-500">→</span>
             <label class="sr-only" for="to">A</label>
             <select id="to" v-model="to" class="flex-1 rounded-lg bg-zinc-800 px-2 py-1.5 ring-1 ring-zinc-700">
-              <option v-for="z in zoneIds" :key="z" :value="z">A {{ z }}</option>
+              <option v-for="z in zoneIds" :key="z" :value="z">Verso {{ z }}</option>
             </select>
           </div>
           <button
